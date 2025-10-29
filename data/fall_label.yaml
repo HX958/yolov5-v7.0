@@ -1,0 +1,19 @@
+# Dataset configuration for hands_label dataset
+# Path: data/hands_label.yaml
+
+# Dataset paths
+path: /root/autodl-tmp/falldetect/fall_dataset  # dataset root dir
+train: train  # train images (relative to 'path') - 90% of data
+val: valid      # val images (relative to 'path') - 10% of data
+test: test    # test images (relative to 'path') - 0% of data
+
+# Background data (optional - uncomment to include)
+# background: separated_data/empty_data/images  # background images for negative training
+
+# Classes
+nc: 1  # number of classes
+names: ['fall']  # class names
+
+# Download script/URL (optional)
+# download: |
+#   # Download script here
